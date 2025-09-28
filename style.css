@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: rgba(128, 128, 128, 0.288);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nav {
+  height: 180px;
+  width: full-width;
+  background-color: rgba(16, 16, 43, 0.938);
+}
+.nav h1 {
+  color: white;
+  text-align: center;
+  padding-top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nav h3 {
+  text-align: center;
+  padding: 10px;
+  color: white;
+  font-style: italic;
+}
+.about {
+  height: 150px;
+  background-color: rgb(255, 255, 255);
+  margin: 20px 120px 0 120px;
+  text-align: center;
+  padding: 40px;
+}
+.common {
+  margin: 20px 120px 0 120px;
+  text-align: center;
+}
+.about p {
+  padding: 10px;
+}
+.edu {
+  height: 200px;
+  background-color: rgba(39, 117, 117, 0.534);
+  padding: 50px;
+}
+.box {
+  width: width-full;
+  height: 30px;
+  background-color: white;
+  margin: 10px 80px 10px 80px;
+  text-align: center;
+}
+.box p {
+  padding: 5px;
+}
+.skills {
+  height: 300px;
+  background-color: rgba(231, 194, 30, 0.534);
+  padding: 50px;
+}
+.projects {
+  height: 250px;
+  background-color: rgba(199, 116, 238, 0.534);
+  padding: 50px;
+}
+.contact {
+  height: 250px;
+  background-color: rgba(255, 255, 255, 0.288);
+  padding: 50px;
+}
+footer {
+  height: 50px;
+  background-color: rgb(18, 13, 22);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
